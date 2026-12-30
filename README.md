@@ -1,4 +1,4 @@
-# Sherbek-y.github.io# Sherbek Yo'ldashev - JavaScript Developer Portfolio
+# Sherbek Yo'ldashev - JavaScript Developer Portfolio
 
 Welcome to my portfolio! I'm a JavaScript developer passionate about 
 creating accessible, performant web applications. Recently completed the 
@@ -113,8 +113,7 @@ Course 5: Capstone Project
 ## 📫 Connect With Me
 
 - **GitHub:** [github.com/Sherbek-y](https://github.com/Sherbek-y)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your email]
+- **LinkedIn:** [https://www.linkedin.com/in/sherbek-yoldashev]
 
 ---
 
