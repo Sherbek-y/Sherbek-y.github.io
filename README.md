@@ -1,3 +1,8 @@
+---
+title: Sherbek Yo'ldashev
+---
+
+
 # Sherbek Yo'ldashev - JavaScript Developer Portfolio
 
 Welcome to my portfolio! I'm a JavaScript developer passionate about 
